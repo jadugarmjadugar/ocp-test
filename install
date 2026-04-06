@@ -1,5 +1,6 @@
-wget https://developers.redhat.com/content-gateway/rest/mirror/pub/openshift-v4/clients/crc/latest/crc-linux-amd64.tar.xz
-tar -xvJf crc-linux-amd64.tar.xz
-cd crc-linux-2.59.0-amd64/
-sudo cp crc /usr/local/bin/
-crc version
+sudo wget https://developers.redhat.com/content-gateway/rest/mirror/pub/openshift-v4/clients/crc/latest/crc-linux-amd64.tar.xz
+tar xvf crc-linux-amd64.tar.xz
+mkdir -p ~/bin
+cp crc-linux-*-amd64/crc ~/bin
+export PATH=$PATH:$HOME/bin
+echo 'export PATH=$PATH:$HOME/bin' >> ~/.bashrc
