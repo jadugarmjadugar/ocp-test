@@ -1,0 +1,5 @@
+wget https://developers.redhat.com/content-gateway/rest/mirror/pub/openshift-v4/clients/crc/latest/crc-linux-amd64.tar.xz
+tar -xvJf crc-linux-amd64.tar.xz
+cd crc-linux-2.59.0-amd64/
+sudo cp crc /usr/local/bin/
+crc version
